@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flash Card - Tubarões</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #dff6ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .flashcard {
+      width: 320px;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .flashcard img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .conteudo {
+      padding: 20px;
+    }
+
+    h2 {
+      color: #005f99;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #444;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="flashcard">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/56/White_shark.jpg" alt="Tubarão-branco">
+
+    <div class="conteudo">
+      <h2>🦈 Tubarão-Branco</h2>
+      <p>
+        O tubarão-branco é um dos maiores peixes predadores do mundo.
+        Ele pode medir mais de 6 metros de comprimento e possui um olfato
+        extremamente apurado para localizar suas presas.
+      </p>
+    </div>
+  </div>
+
+</body>
+</html>
